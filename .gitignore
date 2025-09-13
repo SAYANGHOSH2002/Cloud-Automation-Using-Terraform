@@ -1,0 +1,6 @@
+modules/Iam1/variables.tf
+variables.tf
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+.terraform
