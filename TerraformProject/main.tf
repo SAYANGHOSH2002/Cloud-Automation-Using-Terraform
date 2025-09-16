@@ -19,5 +19,5 @@ module "security_groups" {
 
 provider "aws" {
   region = "eu-north-1" 
-  shared_credentials_files = ["/home/kalbhairav/.aws/credentials"]
+  shared_credentials_files = var.credentials
 }
